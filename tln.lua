@@ -96,7 +96,7 @@ task.spawn(function()
             table.sort(chests, function(a, b) 
                 return (hrp.Position - a.Position).Magnitude < (hrp.Position - b.Position).Magnitude 
             end)
-            
+
             for _, chest in ipairs(chests) do
                 if not running then break end
                 -- Nếu rương vẫn còn và chưa mờ (chưa ai nhặt)
@@ -113,28 +113,4 @@ task.spawn(function()
     end
 end)
 
-print("[Kaizo] Auto Chest Loaded")s = UDim.new(0, 8)
-    local stroke = Instance.new("UIStroke", lbl)
-    stroke.Color = Color3.fromRGB(255, 45, 85)
-    stroke.Thickness = 1.5
-end)
-
--- Dịch UI + đổi logo — quét nhiều lần để bắt logo load chậm
-task.spawn(function()
-    task.wait(2)
-    viethoa(CoreGui)
-    local pg = LP:FindFirstChild("PlayerGui")
-    if pg then viethoa(pg) end
-
-    task.wait(1.5)
-    viethoa(CoreGui)
-    if pg then viethoa(pg) end
-
-    task.wait(2)
-    viethoa(CoreGui)
-    if pg then viethoa(pg) end
-
-    task.wait(3)
-    viethoa(CoreGui)
-    if pg then viethoa(pg) end
-end)
+print("[Kaizo] Auto Chest Loaded")
