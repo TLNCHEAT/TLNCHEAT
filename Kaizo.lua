@@ -2,7 +2,7 @@
      KAIZO HUB  —  Loader (PC / Mobile  ·  Bản Việt Hoá + Restyle)
      ---------------------------------------------------------------------
      Gốc      : Loader.Lua (vxnypromax)  ->  payload pjrm.md (VM 桜 0.9)
-     Rebrand  : Kaizo Hub  —  by Tiktok admin @hetcuu83
+     Rebrand  : Kaizo Hub  —   Tiktok @hetcuu83
 
      Logic gốc giữ nguyên 100%:
        1) check game.GameId trong whitelist
@@ -20,7 +20,7 @@
      ===================================================================== ]]
 
 local CONFIG = {
-    NAME        = "⚡ Kaizo Hub ⚡",
+    NAME        = " Kaizo Hub ",
     FOLDER      = "Kaizo_Official",
     OPEN_LABEL  = "Mở Kaizo UI",
     AUTHOR      = "Tiktok:@hetcuu83",
